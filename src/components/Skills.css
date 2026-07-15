@@ -1,0 +1,37 @@
+.skills-simple {
+  padding: 60px 20px;
+  text-align: center;
+  background: #ffffff;
+  color: #111;
+}
+
+.skills-simple h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.skill-box {
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 20px;
+  font-size: 14px;
+  background: #f8fafc;
+  transition: 0.3s;
+  cursor: default;
+}
+
+.skill-box:hover {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
